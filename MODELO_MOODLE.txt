@@ -1,0 +1,40 @@
+ARCADE MANIA — ENTREGA DO PROJETO DE POO
+
+INTEGRANTES
+1. [NOME COMPLETO 1] — RA [RA 1]
+2. [NOME COMPLETO 2] — RA [RA 2]
+3. [NOME COMPLETO 3] — RA [RA 3]
+4. [NOME COMPLETO 4] — RA [RA 4]
+
+DESCRIÇÃO GERAL (até 10 linhas)
+Arcade Mania é um fliperama virtual com três jogos: Cobrinha, Nave Espacial e Tetris.
+O jogador informa seu nome, escolhe um jogo e participa de partidas interativas no navegador.
+O JavaScript controla os movimentos, as colisões e os eventos dos jogos.
+O PHP utiliza classes orientadas a objetos para validar e calcular as pontuações.
+Os resultados são armazenados no MySQL e apresentados em rankings por jogo.
+O sistema também permite consultar o histórico recente do jogador identificado.
+
+REPOSITÓRIO PÚBLICO
+https://github.com/[SEU-USUARIO]/arcade-mania
+
+VERSÃO ENTREGUE
+Tag: entrega-final
+Commit (hash completo): [COLAR A SAÍDA DE git rev-parse HEAD]
+
+TABELA DE TÉCNICAS
+- Classe abstrata: classes/Jogo.php (abstract class Jogo).
+- Herança: classes/JogoCobrinha.php, JogoNave.php e JogoTetris.php (extends Jogo).
+- Polimorfismo: classes/Fliperama.php (calcularPontos recebe Jogo e chama calcularPontuacao).
+- Encapsulamento: classes/Jogo.php, Jogador.php e Fliperama.php (private/protected e getters/setters).
+- Exceção personalizada: classes/PontuacaoInvalidaException.php, Jogo.php e acoes/finalizar.php (extends Exception, throw e try/catch).
+- Constante de uso real: classes/JogoCobrinha.php, JogoNave.php e JogoTetris.php (valores na fórmula dos pontos).
+- Factory/Singleton: não implementado (extra opcional).
+
+TABELA DE AUTORIA (preencher com autores verdadeiros)
+- [NOME 1 — RA]: responsável por Jogo.php e PontuacaoInvalidaException.php.
+- [NOME 2 — RA]: responsável por JogoCobrinha.php, JogoNave.php, JogoTetris.php e JavaScript dos jogos.
+- [NOME 3 — RA]: responsável por Jogador.php, Fliperama.php, ações PHP e banco de dados.
+- [NOME 4 — RA]: responsável por index.php, ranking.php, páginas dos jogos e CSS.
+
+ATENÇÃO: confirmar efetiva contribuição, cabeçalhos e commits de cada integrante.
+Somente UM integrante do grupo deve submeter a atividade.

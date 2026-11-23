@@ -1,0 +1,13 @@
+# Arquivos temporários locais / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Não publicar segredos, configurações pessoais nem exportações do banco
+.env
+.env.*
+config/conexao.local.php
+*.sql.gz
+*.bak
