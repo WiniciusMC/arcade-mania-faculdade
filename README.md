@@ -29,12 +29,12 @@ O sistema também permite consultar o histórico recente do jogador identificado
 ## Preparação no XAMPP (Windows)
 
 1. Instale o [XAMPP](https://www.apachefriends.org/pt_br/download.html) com PHP 8.1 ou superior.
-2. Extraia **a pasta `arcade-mania`** para `C:\xampp\htdocs\arcade-mania` (verifique se não ficou uma pasta `arcade-mania` dentro de outra).
+2. Para colaborar pelo GitHub, clone o repositório em `C:\xampp\htdocs\arcade-mania-faculdade`. Se preferir utilizar o ZIP original, a pasta pode se chamar `arcade-mania`.
 3. No painel do XAMPP, clique em **Start** para **Apache** e **MySQL**.
 4. Abra `http://localhost/phpmyadmin` no navegador.
 5. Clique na aba **Importar**, selecione `database/arcade_mania.sql` e execute. O arquivo cria o banco e suas tabelas.
-6. Abra `http://localhost/arcade-mania/` e informe um nome de jogador.
-7. Jogue e confira `http://localhost/arcade-mania/ranking.php`.
+6. Abra `http://localhost/arcade-mania-faculdade/` (ou `http://localhost/arcade-mania/` se esse for o nome da pasta) e informe um nome de jogador.
+7. Jogue e confira a página `ranking.php` no mesmo endereço local.
 
 > **Banco padrão:** host `127.0.0.1`, porta `3306`, banco `arcade_mania`, usuário `root` e senha vazia. Se seu XAMPP usa outras credenciais ou porta, configure as variáveis `ARCADE_DB_HOST`, `ARCADE_DB_PORT`, `ARCADE_DB_NAME`, `ARCADE_DB_USER` e `ARCADE_DB_PASSWORD` no ambiente local. **Não publique senhas no GitHub.**
 
@@ -99,21 +99,26 @@ arcade-mania/
 | Constantes com função real | `classes/JogoCobrinha.php`, `JogoNave.php`, `JogoTetris.php` | Valores fixos usados para calcular a pontuação |
 | Factory / Singleton (extra) | Não aplicado | Opcional segundo o enunciado |
 
-**Teste de POO (não precisa de banco):** acesse `http://localhost/arcade-mania/tests/testar_poo.php`.
+**Teste de POO (não precisa de banco):** acesse `/tests/testar_poo.php` no mesmo endereço local do projeto.
 O teste verifica cálculo polimórfico para os três jogos e tratamento da exceção personalizada.
 
-## Autoria por integrante — PREENCHER COM DADOS REAIS
+## Integrantes informados e distribuição proposta
 
-> **Antes da entrega:** troque os campos abaixo e os cabeçalhos dos sete arquivos em `classes/` pelos **nomes verdadeiros e RAs**. Cada integrante deve criar os commits referentes às suas próprias implementações; não simule autoria.
+> **Atenção acadêmica:** o enunciado do professor limita o grupo a **até quatro integrantes**, mas foram informadas **cinco pessoas** abaixo. A participação de cinco precisa de autorização expressa do professor antes da entrega. Esta tabela registra uma **proposta de responsabilidade**, e **não comprova implementação individual**. Ajustem-na às contribuições que cada pessoa efetivamente fizer.
 
-| Integrante | RA | Classes / arquivos sob responsabilidade |
-| --- | --- | --- |
-| **[NOME 1]** | **[RA 1]** | `classes/Jogo.php`, `classes/PontuacaoInvalidaException.php` |
-| **[NOME 2]** | **[RA 2]** | `classes/JogoCobrinha.php`, `classes/JogoNave.php`, `classes/JogoTetris.php`, `js/cobrinha.js`, `js/nave.js`, `js/tetris.js` |
-| **[NOME 3]** | **[RA 3]** | `classes/Jogador.php`, `classes/Fliperama.php`, `acoes/`, `database/`, `config/conexao.php` |
-| **[NOME 4]** | **[RA 4]** | `index.php`, `ranking.php`, `jogos/`, `css/`, integração visual |
+| Integrante | Nome completo | RA | Área de responsabilidade proposta |
+| --- | --- | --- | --- |
+| 1 | **Winicius Mestre Carvalho** | `2023106090025` | Coordenação; `classes/Jogo.php` e `classes/PontuacaoInvalidaException.php` — mediante participação efetiva na revisão/implementação |
+| 2 | **Renata Catarine Caldas de Medeiros** | `2026106090015` | Regras e funcionamento de Cobrinha, Nave e Tetris: `classes/JogoCobrinha.php`, `classes/JogoNave.php`, `classes/JogoTetris.php` e `js/` dos jogos |
+| 3 | **Mikael Juliano Viana de Souza** | `2026106090001` | Gerenciamento e persistência: `classes/Jogador.php`, `classes/Fliperama.php`, `acoes/`, `database/`, `config/conexao.php` |
+| 4 | **Julia Mendonça Couto** | `2026106090033` | Testes, ranking e documentação: `tests/`, `ranking.php`, revisão de `README.md` |
+| 5 | **Elza Marissa Vasconcelos Domiense** | `2026106090010` | Interface e integração visual: `index.php`, `jogos/`, `css/estilo.css` — **se a participação de cinco for autorizada** |
 
-Arquivos compartilhados (por exemplo `config/bootstrap.php`, `js/jogo-comum.js`, testes e este README) devem ter seus responsáveis efetivos documentados pelos integrantes que os modificarem.
+> **Não atribuir retroativamente autoria:** a base do projeto foi publicada em um commit inicial e os nomes acima não significam que essas pessoas escreveram os arquivos existentes. Para atender ao professor, cada integrante deve revisar, corrigir, testar ou implementar de verdade a parte combinada, registrar os próprios commits e atualizar os cabeçalhos PHP conforme a participação real. Quando uma classe tiver duas pessoas responsáveis, registrar ambas. Não alterar autores/datas de commits antigos para simular trabalho.
+
+### Evidências de participação
+
+As contribuições efetivas devem ser registradas no arquivo [`CONTRIBUICOES.md`](CONTRIBUICOES.md), indicando para cada pessoa o arquivo modificado, a mudança realizada, os testes e o link para o commit ou Pull Request. O histórico de commits da branch principal não é suficiente sozinho: verificar também branches remotas e Pull Requests.
 
 ## Testes manuais antes de enviar
 
